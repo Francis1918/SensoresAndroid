@@ -1,9 +1,57 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Sensores" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <!-- La app es siempre oscura: día y noche comparten el mismo tema base. -->
+    <style name="Base.Theme.Sensores" parent="Theme.Material3.Dark.NoActionBar" />
+
+    <style name="Theme.Sensores" parent="Base.Theme.Sensores">
+        <item name="colorPrimary">@color/vault_cyan</item>
+        <item name="colorOnPrimary">@color/vault_background</item>
+        <item name="colorSecondary">@color/vault_amber</item>
+        <item name="colorOnSecondary">@color/vault_background</item>
+        <item name="colorSurface">@color/vault_steel_dark</item>
+        <item name="colorOnSurface">@color/vault_text</item>
+        <item name="colorOnSurfaceVariant">@color/vault_text_dim</item>
+        <item name="colorError">@color/vault_red</item>
+        <item name="colorOutline">@color/vault_steel</item>
+        <item name="android:colorBackground">@color/vault_background</item>
+        <item name="android:windowBackground">@color/vault_background</item>
+        <item name="android:statusBarColor">@color/vault_background</item>
+        <item name="android:navigationBarColor">@color/vault_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
     </style>
 
-    <style name="Theme.Sensores" parent="Base.Theme.Sensores" />
+    <style name="Widget.VaultCracker.Button" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/vault_text</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="backgroundTint">#26161D26</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="iconTint">@color/vault_cyan</item>
+        <item name="iconSize">18dp</item>
+        <item name="iconPadding">6dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="rippleColor">#3300E5FF</item>
+        <item name="strokeColor">#668B9BB4</item>
+    </style>
+
+    <style name="Widget.VaultCracker.Button.Primary">
+        <item name="android:textColor">@color/vault_background</item>
+        <item name="backgroundTint">@color/vault_cyan</item>
+        <item name="iconTint">@color/vault_background</item>
+        <item name="rippleColor">#40FFFFFF</item>
+        <item name="strokeColor">@color/vault_cyan</item>
+    </style>
+
+    <style name="Widget.VaultCracker.Toggle" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/toggle_text</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.14</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="backgroundTint">@color/toggle_background</item>
+        <item name="rippleColor">#3300E5FF</item>
+        <item name="strokeColor">@color/toggle_stroke</item>
+    </style>
 </resources>

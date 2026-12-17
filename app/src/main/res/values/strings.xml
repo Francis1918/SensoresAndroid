@@ -1,3 +1,74 @@
-<resources>
-    <string name="app_name">Sensores</string>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">VaultCracker: Caja Fuerte Táctil</string>
+
+    <!-- Barra superior -->
+    <string name="title">VAULT CRACKER</string>
+    <string name="cd_xray">Modo Rayos X</string>
+    <string name="cd_telemetry">Telemetría y sensores</string>
+    <string name="cd_sound_on">Silenciar sonido</string>
+    <string name="cd_sound_off">Activar sonido</string>
+    <string name="cd_close_telemetry">Cerrar telemetría</string>
+    <string name="cd_vault">Perilla de la caja fuerte</string>
+
+    <!-- Estados -->
+    <string name="status_idle">Sostén plano y gira lentamente</string>
+    <string name="status_not_level">Pon el teléfono plano, pantalla hacia arriba</string>
+    <string name="status_warm">Tibio… sigue girando</string>
+    <string name="status_hot">Caliente… afina despacio</string>
+    <string name="status_holding">Mantén quieto… %1$d%%</string>
+    <string name="status_need_level">¡Nivela el teléfono y quédate quieto!</string>
+    <string name="status_penalty">Pulso perdido: pin reiniciado</string>
+    <string name="status_penalty_drop">Pulso perdido: cayó el pin %1$d</string>
+    <string name="status_pin_secured" tools:ignore="PluralsCandidate">Pin %1$d asegurado. Busca el siguiente</string>
+    <string name="status_unlocked">¡Bóveda abierta!</string>
+    <string name="status_calibrated">Calibrado: dial en 00</string>
+    <string name="status_new_game">Nueva combinación generada</string>
+    <string name="status_mode_normal">Modo Normal: tolerancia ±2, hasta 28°</string>
+    <string name="status_mode_expert">Modo Experto: tolerancia ±1, hasta 18°</string>
+
+    <!-- Avisos de sensores -->
+    <string name="warning_no_gyro">Este equipo no tiene giroscopio. Gira el dial arrastrándolo con el dedo.</string>
+    <string name="warning_no_accel">Este equipo no tiene acelerómetro. La medición de pulso está desactivada.</string>
+    <string name="warning_no_sensors">Sin giroscopio ni acelerómetro. Gira el dial con el dedo; el pulso no se mide.</string>
+
+    <!-- Barra inferior -->
+    <string name="btn_calibrate">CALIBRAR (0°)</string>
+    <string name="btn_new_combination">NUEVA COMBINACIÓN</string>
+    <string name="mode_normal">NORMAL</string>
+    <string name="mode_expert">EXPERTO</string>
+
+    <!-- Telemetría -->
+    <string name="telemetry_title">TELEMETRÍA</string>
+    <string name="telemetry_rate_game">GAME</string>
+    <string name="telemetry_rate_ui">UI</string>
+    <string name="telemetry_state_active">SensorManager: ● ACTIVO</string>
+    <string name="telemetry_state_paused">SensorManager: ○ PAUSADO</string>
+    <string name="telemetry_hint_button">Mostrar pista (Demo)</string>
+    <string name="telemetry_hint_value">Combinación: %1$s</string>
+
+    <!-- Victoria -->
+    <string name="victory_title">BÓVEDA ABIERTA</string>
+    <string name="victory_code_label">CÓDIGO DESCIFRADO</string>
+    <string name="victory_time_label">TIEMPO</string>
+    <string name="victory_stability_label">PULSO PROMEDIO</string>
+    <string name="victory_mode_label">MODO</string>
+    <string name="victory_failures_label">FALLOS</string>
+    <string name="victory_button">NUEVA BÓVEDA</string>
+
+    <!-- Textos dibujados en la caja fuerte -->
+    <string name="hud_dial">DIAL</string>
+    <string name="hud_cold">FRÍO</string>
+    <string name="hud_warm">TIBIO</string>
+    <string name="hud_hot">CALIENTE</string>
+    <string name="hud_hold">MANTÉN</string>
+    <string name="hud_level">NIVELA</string>
+    <string name="hud_fail">FALLO</string>
+    <string name="hud_open">ABIERTA</string>
+    <string name="hud_pin">PIN %1$d/%2$d</string>
+    <string name="hud_tilt">INCLINACIÓN</string>
+    <string name="hud_tilt_limit">máx %1$d°</string>
+    <string name="hud_pulse">PULSO</string>
+    <string name="hud_pulse_steady">FIRME</string>
+    <string name="hud_pulse_alert">ALERTA</string>
+    <string name="hud_pulse_unstable">INESTABLE</string>
 </resources>

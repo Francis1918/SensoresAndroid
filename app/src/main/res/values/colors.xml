@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="vault_background">#FF0B0F14</color>
+    <color name="vault_steel_dark">#FF161D26</color>
+    <color name="vault_steel">#FF8B9BB4</color>
+    <color name="vault_cyan">#FF00E5FF</color>
+    <color name="vault_amber">#FFFFB300</color>
+    <color name="vault_green">#FF00E676</color>
+    <color name="vault_red">#FFFF3D57</color>
+
+    <color name="vault_text">#FFE6EDF7</color>
+    <color name="vault_text_dim">#FF8B9BB4</color>
+    <color name="vault_scrim">#8C05080C</color>
 </resources>
